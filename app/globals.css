@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FAF9F6;
+  --ink: #111111;
+  --muted: #666666;
+  --line: #CFCFCF;
+  --accent: #B4C3B1;
+}
+html, body { background: var(--bg); color: var(--ink); }
+.card { @apply bg-white border border-line rounded-2xl p-6 shadow-soft; }
+.pill { @apply inline-block border border-line rounded-full px-3 py-1 text-sm text-muted; }
